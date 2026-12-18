@@ -23,7 +23,7 @@ Install the public skill from this repository. It runs the pinned npm CLI on Nod
 npx skills add ordokind/cli --skill skill-size-audit
 ```
 
-See [skill-size-audit](skills/skill-size-audit/SKILL.md) for invocation and report handling.
+See [skill-size-audit](skills/skill-size-audit/SKILL.md) for invocation and report handling. The skill is distributed under [MIT-0](skills/skill-size-audit/LICENSE).
 
 ## 本地使用 / Usage
 

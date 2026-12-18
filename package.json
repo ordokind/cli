@@ -1,0 +1,13 @@
+{
+  "name": "@ordokind/cli",
+  "version": "0.1.0",
+  "description": "Audit local Agent Skills for oversized assets, CSV bloat and duplicate skill directories.",
+  "repository": { "type": "git", "url": "git+https://github.com/ordokind/cli.git" },
+  "bin": { "ordokind": "bin/ordokind.mjs" },
+  "files": ["bin/ordokind.mjs"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test", "prepack": "npm test" },
+  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org/" },
+  "license": "UNLICENSED",
+  "keywords": ["agent-skills","cli","disk-usage","csv","audit"]
+}

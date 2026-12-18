@@ -6,12 +6,24 @@ A local, dependency-free disk usage audit for Agent Skills. Find large CSV asset
 
 ## 安装 / Installation
 
-包在 npm 上发布后，可用以下命令安装。Once the package is available on npm, install it with:
+从 npm 安装 CLI。Install the CLI from npm:
 
 ```bash
 npm install --global @ordokind/cli
 ordokind --version
 ```
+
+## Agent Skill / 智能体技能
+
+Install the public skill from this repository. It runs the pinned npm CLI on Node.js 20+.
+
+安装技能后可直接发起技能体积检查，无需克隆本工程或全局安装 CLI。
+
+```bash
+npx skills add ordokind/cli --skill skill-size-audit
+```
+
+See [skill-size-audit](skills/skill-size-audit/SKILL.md) for invocation and report handling.
 
 ## 本地使用 / Usage
 
@@ -44,4 +56,6 @@ Exit codes are `0` for a clean scan, `1` for findings, and `2` for invalid argum
 Run `npm test` in the source project. All dependencies are Node built-ins.
 在源码目录运行 `npm test`。工具仅使用 Node.js 内置模块。
 
-许可 / License · `UNLICENSED`
+Verify an installed copy of the skill with `ORDOKIND_SKILL_DIR=/path/to/installed/skill-size-audit node --test checks/verify-skill-size-audit.mjs`.
+
+CLI 软件包许可 / CLI package license · `UNLICENSED`

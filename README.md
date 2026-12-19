@@ -15,9 +15,15 @@ ordokind --version
 
 ## Agent Skill / 智能体技能
 
-Install the public skill from this repository. It runs the pinned npm CLI on Node.js 20+.
+Install the current skill from [OrdoKind Skills](https://github.com/ordokind/skills). It runs the pinned npm CLI on Node.js 20+.
 
-安装技能后可直接发起技能体积检查，无需克隆本工程或全局安装 CLI。
+最新技能请从 [OrdoKind Skills](https://www.skills.sh/ordokind/skills/skill-size-audit) 安装。安装技能后可直接发起技能体积检查，无需克隆本工程或全局安装 CLI。
+
+```bash
+npx skills add ordokind/skills --skill skill-size-audit
+```
+
+The original installation command remains available for the archived MIT-0 release. 以下命令仍可安装原 MIT-0 版本。
 
 ```bash
 npx skills add ordokind/cli --skill skill-size-audit
